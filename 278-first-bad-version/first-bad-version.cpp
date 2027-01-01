@@ -11,7 +11,8 @@ public:
 
             if (isBadVersion(mid)) {
                 high = mid;
-            } else {
+            } 
+            else {
                 low = mid + 1;
             }
         }
